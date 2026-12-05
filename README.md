@@ -34,3 +34,7 @@ A model-specific configuration template with boot-file checksums, a record of wh
 | [USB experiments](experiments/2026-11-20/README.md) | The Acer microphone fix and Intel 9560 AirDrop development |
 | [Diagnostics and research](research/SF514-53T-diagnostics-and-plan.md) | Boot-menu investigation, microphone notes, and the original test plan |
 | [EFI validator](scripts/validate-efi.py) | Public template, boot-file manifest, and pinned archive checks |
+
+## License and third-party components
+
+This repository does not currently have a top-level license for the whole collection. The included components retain their own terms: [microphone driver (BSD 3-Clause)](experiments/2026-11-20/intel-sst-mic/LICENSE), [Intel SOF firmware](experiments/2026-11-20/intel-sst-mic/LICENCE.Intel), and the [AirDrop](experiments/2026-11-20/intel9560-airdrop/LICENSE) and [AWDL](experiments/2026-11-20/intel9560-awdl/LICENSE) experiment license texts. The component licenses do not establish one license for the entire EFI.
