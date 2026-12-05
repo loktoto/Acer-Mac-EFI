@@ -6,6 +6,12 @@ A model-specific configuration template with boot-file checksums, a record of wh
 
 [Start with the stable guide](stable/SF514-53T-Sequoia-15.8.3/README.md) · [See the hardware checks](stable/SF514-53T-Sequoia-15.8.3/README.md#hardware-verification) · [View the pinned v1 profile](https://github.com/loktoto/Acer-Mac-EFI/tree/sf514-53t-sequoia-15.8.3-efi-v1/stable/SF514-53T-Sequoia-15.8.3)
 
+## Match the profile before copying anything
+
+Use the [stable v1 profile](https://github.com/loktoto/Acer-Mac-EFI/tree/sf514-53t-sequoia-15.8.3-efi-v1) for the reported hardware result, rather than assuming a later source snapshot has been tested. Compare the model, wireless IDs and macOS build below with your own system. If any differ, treat the profile as **unverified** for that machine.
+
+Before installing: check the [boot-file manifest](stable/SF514-53T-Sequoia-15.8.3/SHA256SUMS) against a copy of your known-good EFI and validate the populated configuration separately. A matching manifest verifies the listed files; it does not validate the personalized plist or replace the documented post-boot checks. Do not share a populated plist or device identifiers.
+
 ## Tested configuration
 
 | Component | Tested on |
